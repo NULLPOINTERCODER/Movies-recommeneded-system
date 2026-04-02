@@ -1,0 +1,23 @@
+# Python and Streamlit 
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+.streamlit/config.toml
+
+# IDEs
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data (Git LFS manages large pickles, but some might want to ignore local temp data)
+# similarity.pkl - tracked by Git LFS manually, so don't ignore it here
+# movie_dict.pkl - tracked by Git LFS manually, so don't ignore it here
+
+# Logs
+pip-log.txt
+pip-delete-this-directory.txt
