@@ -4,7 +4,7 @@ import pandas as pd
 import requests
 
 # ---------------- CONFIG ----------------
-TMDB_API_KEY = "fc52b709d679b250c1a0d17668fc96db"
+TMDB_API_KEY = "Your API key"
 POSTER_BASE_URL = "https://image.tmdb.org/t/p/w500"
 PLACEHOLDER_IMAGE = "https://via.placeholder.com/500x750?text=No+Image"
 
