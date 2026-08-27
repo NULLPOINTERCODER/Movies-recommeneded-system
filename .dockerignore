@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitattributes
+.gitignore
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.ipynb
+render.yaml
+Dockerfile
+.dockerignore
+README.md
